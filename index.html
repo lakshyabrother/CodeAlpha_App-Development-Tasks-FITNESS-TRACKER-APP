@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitTrack Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <h2>🏋️ FitTrack</h2>
+        <p>Stay healthy, stay strong!</p>
+    </div>
+
+    <ul>
+        <li class="active"><i class="fa-solid fa-house"></i> Dashboard</li>
+        <li><i class="fa-solid fa-plus"></i> Add Workout</li>
+        <li><i class="fa-solid fa-clock"></i> History</li>
+        <li><i class="fa-solid fa-chart-column"></i> Statistics</li>
+        <li><i class="fa-solid fa-bullseye"></i> Goals</li>
+    </ul>
+
+</div>
+
+<div class="main">
+
+    <h1>Dashboard</h1>
+    <p>Overview of your fitness journey</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🔥 Total Calories</h3>
+            <h2 id="calories">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>🏋️ Total Workouts</h3>
+            <h2 id="workouts">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>👟 Total Duration</h3>
+            <h2 id="duration">0 min</h2>
+        </div>
+
+        <div class="card">
+            <h3>🚶 Steps</h3>
+            <h2>1200</h2>
+        </div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="form-box">
+
+            <h2>Add Workout</h2>
+
+            <input type="text"
+            id="workout"
+            placeholder="Workout Type">
+
+            <input type="number"
+            id="minutes"
+            placeholder="Duration (Minutes)">
+
+            <input type="number"
+            id="burned"
+            placeholder="Calories Burned">
+
+            <button onclick="addWorkout()">
+                Add Workout
+            </button>
+
+        </div>
+
+        <div class="chart-box">
+
+            <h2>Weekly Progress</h2>
+
+            <canvas id="chart"></canvas>
+
+        </div>
+
+    </div>
+
+    <div class="history">
+
+        <h2>Workout History</h2>
+
+        <div id="history"></div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
